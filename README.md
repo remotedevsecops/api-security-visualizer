@@ -16,10 +16,10 @@
 
 ### 🔗 결과 샘플
 
-- **[렌더된 대시보드 바로 보기](https://raw.githack.com/remotedevsecops/api-security-visualizer/main/data/report.html)** — M1 목록 + 확정 취약점 흐름(시퀀스·차분 매트릭스)
+- **[렌더된 대시보드 바로 보기](https://remotedevsecops.github.io/api-security-visualizer/data/report.html)** — M1 목록 + 확정 취약점 흐름(시퀀스·차분 매트릭스)
 - 원본: [`data/report.html`](data/report.html) · [`data/attack_surface.html`](data/attack_surface.html) (crAPI 실습 앱 결과라 비식별 불필요)
 
-> GitHub에선 `.html`이 소스로만 보여 위 링크는 githack 프록시로 렌더합니다.
+> GitHub에선 `.html`이 소스로만 보여 위 링크는 GitHub Pages로 렌더합니다.
 
 ## 한눈에
 
