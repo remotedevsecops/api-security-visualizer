@@ -1,5 +1,7 @@
 # API 보안 가시화 툴킷 (apisec)
 
+**▶ [렌더된 데모 대시보드 바로 보기](https://remotedevsecops.github.io/api-security-visualizer/data/report.html)** — OWASP crAPI 실행 결과를 브라우저에서 바로 확인
+
 금융권 API의 **인가 취약점(BOLA)·무인증 노출·개인정보 유출**을 정적 분석으로 발견하고,
 가드레일 아래에서 **실제 요청으로 확정**하는 파이프라인. OWASP crAPI(의도적 취약 실습 앱)로 검증.
 
@@ -15,6 +17,8 @@
 > 패턴 매칭(Semgrep) → 데이터 흐름(CodeQL) → 런타임 실증(M3)의 **3단계 깊이**를 교차해 오탐을 줄이는 게 설계 핵심.
 
 ### 🔗 결과 샘플
+
+[![API 보안 가시화 대시보드 — 파이프라인·요약·엔드포인트 목록](data/report.png)](https://remotedevsecops.github.io/api-security-visualizer/data/report.html)
 
 - **[렌더된 대시보드 바로 보기](https://remotedevsecops.github.io/api-security-visualizer/data/report.html)** — M1 목록 + 확정 취약점 흐름(시퀀스·차분 매트릭스)
 - 원본: [`data/report.html`](data/report.html) · [`data/attack_surface.html`](data/attack_surface.html) (crAPI 실습 앱 결과라 비식별 불필요)
